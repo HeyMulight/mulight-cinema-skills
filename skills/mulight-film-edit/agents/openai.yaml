@@ -1,0 +1,4 @@
+interface:
+  display_name: "沐光 · 影片剪辑"
+  short_description: "从看素材、构建节奏到音画同步与逐镜返修，交付可编辑成片"
+  default_prompt: "用 $mulight-film-edit 把这批素材剪成一条有清晰起伏的短片，并复查关键切点和音画同步。"

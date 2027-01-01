@@ -1,0 +1,4 @@
+interface:
+  display_name: "沐光 · Blender 影像"
+  short_description: "从灰模机位、真实材质到运动试渲，制作可编辑的三维镜头"
+  default_prompt: "用 $mulight-blender 根据我的题材制作原创三维镜头，先验证构图、受力和最难的连续运动。"
