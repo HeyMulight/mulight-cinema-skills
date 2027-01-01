@@ -1,51 +1,61 @@
-![沐光影像 · Cinema Skills · 《夜航 09》14.04 秒画面](cover.jpg)
-
 # 沐光影像 · Cinema Skills
 
-**让 Codex 帮你剪一条片，或在 Blender 里做一组镜头。** 说清楚想让观众看见什么，剩下的从选素材、定机位到试渲、审片，都可以分步完成。
+让 Codex 帮你剪一条片，或在 Blender 里做一组镜头。两套技能可以一起用，也能单独装。
 
-[安装与试用](#安装与试用)　·　[影片剪辑](skills/mulight-film-edit/SKILL.md)　·　[Blender 三维](skills/mulight-blender/SKILL.md)　·　[剪辑案例](skills/mulight-film-edit/references/cases.md)　·　[三维案例](skills/mulight-blender/references/cases.md)　·　[实测与限制](#实测与限制)
+**[一键安装](#一键安装)　·　[第一次试用](#第一次试用)　·　[作品拆解](#六部作品六个现场问题)　·　[下载离线包](https://github.com/HeyMulight/mulight-cinema-skills/releases/latest/download/Mulight-Cinema-Skills.zip)**
 
-| 影片剪辑 · Film Edit | 三维影像 · Blender |
-|:---|:---|
-| ![留灯 · 深空回信](skills/mulight-film-edit/references/frames/letter-1.jpg) | ![夜航 09](skills/mulight-blender/references/frames/night-3.jpg) |
-| **$mulight-film-edit**　素材筛选、节奏、声音、字幕、局部返修与导出检查 | **$mulight-blender**　机位、模型、材质、灯光、运动、渲染与工程复查 |
-| [剪法](skills/mulight-film-edit/references/direction.md) · [声音与字幕](skills/mulight-film-edit/references/sound.md) · [工具与返修](skills/mulight-film-edit/references/delivery.md) | [摄影](skills/mulight-blender/references/camera.md) · [造型与布光](skills/mulight-blender/references/look.md) · [运动](skills/mulight-blender/references/motion.md) · [渲染](skills/mulight-blender/references/render.md) |
+## 一键安装
 
-> **想先看效果？** 下载并解压整个仓库，双击根目录的 `index.html`。在「镜头放映室」切换 6 部作品、19 张实片截图，点击秒数查看同一部片的不同画面，复制对应的创作指令。页面离线运行，GitHub 文件预览只显示 HTML 源码。
+**下面三段任选一段。** 点代码框右上角的复制按钮，粘贴到 **Codex 对话框** 里发送。无需打开终端，也不用先下载仓库。若出现授权提示，核对来源是 `HeyMulight/mulight-cinema-skills`，写入位置是个人技能目录。
 
-## 安装与试用
-
-### 第一步 · 复制给 Codex
-
-用有权限的 GitHub 账号访问仓库，或者下载 ZIP，解压后让 Codex 打开该目录。把下面这段话发给 Codex。只需一个技能时删去另一个名称。
+### 全部安装 · 剪辑 + Blender 三维
 
 ~~~text
-请安装沐光影像的两个 Codex Skills。
-优先使用我打开的完整解压目录，否则从 https://github.com/HeyMulight/mulight-cinema-skills 获取。
-将 skills/mulight-film-edit 和 skills/mulight-blender 两个完整目录安装到我的个人 Codex Skills 目录。
-先检查同名版本，不覆盖已有文件。安装后核对 SKILL.md、agents、references、assets 和 scripts 是否齐全。
-不要自动安装其他软件，也不要改动我的项目。
+直接用 $skill-installer 从以下 GitHub 仓库安装到我的个人 Codex 技能目录。
+https://github.com/HeyMulight/mulight-cinema-skills
+skills/mulight-film-edit
+skills/mulight-blender
+逐个跳过已有的同名目录，不覆盖。核对各技能文件是否齐全，报告安装结果并给我试用指令。不要额外安装软件。
 ~~~
 
-**成功标志**　重新启动 Codex，在新对话输入 `$mulight`，可找到两个技能。安装只复制技能文件。执行任务时，脚本与本机应用会读取你指定的素材，在新的输出位置写入文件。
+### 只装影片剪辑
+
+~~~text
+直接用 $skill-installer 从以下 GitHub 仓库安装到我的个人 Codex 技能目录。
+https://github.com/HeyMulight/mulight-cinema-skills
+skills/mulight-film-edit
+逐个跳过已有的同名目录，不覆盖。核对各技能文件是否齐全，报告安装结果并给我试用指令。不要额外安装软件。
+~~~
+
+### 只装 Blender 三维
+
+~~~text
+直接用 $skill-installer 从以下 GitHub 仓库安装到我的个人 Codex 技能目录。
+https://github.com/HeyMulight/mulight-cinema-skills
+skills/mulight-blender
+逐个跳过已有的同名目录，不覆盖。核对各技能文件是否齐全，报告安装结果并给我试用指令。不要额外安装软件。
+~~~
+
+**成功标志**　Codex 报告所选技能已安装。在下一轮输入 `$mulight`，应能找到你选的 `$mulight-film-edit` 或 `$mulight-blender`。也可以直接发下面的试用指令。
+
+安装只添加技能文件。实际运行剪辑脚本需要 Python、FFmpeg 和 ffprobe，制作三维需要 Blender。可以先让 Codex 检查本机缺什么。
 
 <details>
-<summary>没有自动安装入口，或想手动安装</summary>
+<summary>装不上、找不到技能，或想更新和卸载？点这里</summary>
 
-1. 在仓库页面点 Code → Download ZIP。解压后打开 skills。
-2. 找到两个与上面同名的文件夹。复制完整文件夹到个人技能目录。常见位置是 Windows 的 `%USERPROFILE%\.codex\skills` 或 macOS、Linux 的 `~/.codex/skills`。自定义了 CODEX_HOME 时用其下的 skills。
-3. 检查路径形如 `skills/mulight-film-edit/SKILL.md`，避免多套一层 skills 或仓库名。如果已有同名目录，先备份到技能目录外。
-4. 重启 Codex。更新时只替换已备份的对应目录。移除时可把这两个目录移到技能目录外，保留生成的成片和工程。
+1. **下载失败**　[下载离线包](https://github.com/HeyMulight/mulight-cinema-skills/releases/latest/download/Mulight-Cinema-Skills.zip)，完整解压后，在 Codex 打开包含 `index.html` 的文件夹。用浏览器打开 `index.html`，在「安装到 Codex」复制本地安装指令。也可从 GitHub 绿色的 Code 按钮选择 Download ZIP。
+2. **手动安装**　打开解压后的 `skills`，将所需的整个技能文件夹复制到个人技能目录。Windows 通常是 `%USERPROFILE%\.codex\skills`，macOS 和 Linux 通常是 `~/.codex/skills`。设置过 `CODEX_HOME` 时用其下的 `skills`。遇到同名目录先跳过。
+3. **没有出现**　重启 Codex 并新建对话。仍找不到时检查路径。以剪辑为例，打开 `skills/mulight-film-edit/` 就应直接看到 `SKILL.md`，中间不要多套一层仓库名或 `skills`。
+4. **提示已存在**　已安装的版本会保留。更新前把对应目录移到技能目录外备份，再发送安装指令。卸载时只需把该技能文件夹移出，已生成的工程和成片可以保留。
 
 </details>
 
-### 第二步 · 试一个真实任务
+## 第一次试用
 
 **有现成素材，想剪成片**
 
 ~~~text
-$mulight-film-edit 把这批素材剪成一条 30 秒的产品短片。第一镜让我看到产品最有意思的动作，
+$mulight-film-edit 把我提供的素材剪成一条 30 秒的产品短片。第一镜让我看到产品最有意思的动作，
 中间交代它怎样解决问题，结尾完整演示一次。音乐不要盖住人声。给我成片和可修改的剪辑表。
 ~~~
 
@@ -64,9 +74,21 @@ $mulight-film-edit 只把产品亮相多留 6 帧，总时长不变。检查后�
 先告诉我从哪里腾出这 6 帧，保留原版本，给我改前改后同一起点的对照。
 ~~~
 
-### 第三步 · 看交付
+### 怎样验收
 
 预览图和技术报告各有用途。剪辑先按原速看，再关声看画面、关画看声音。三维先对同一机位的关键帧，再检查连续运动。需要原生工程时明确指定软件和版本。确认能重新打开、找到素材并独立修改轨道或对象。
+
+## 两套技能分别能做什么
+
+![沐光影像 · Cinema Skills · 《夜航 09》14.04 秒画面](cover.jpg)
+
+| 影片剪辑 · Film Edit | 三维影像 · Blender |
+|:---|:---|
+| ![留灯 · 深空回信](skills/mulight-film-edit/references/frames/letter-1.jpg) | ![夜航 09](skills/mulight-blender/references/frames/night-3.jpg) |
+| **$mulight-film-edit**　素材筛选、节奏、声音、字幕、局部返修与导出检查 | **$mulight-blender**　机位、模型、材质、灯光、运动、渲染与工程复查 |
+| [剪法](skills/mulight-film-edit/references/direction.md) · [声音与字幕](skills/mulight-film-edit/references/sound.md) · [工具与返修](skills/mulight-film-edit/references/delivery.md) | [摄影](skills/mulight-blender/references/camera.md) · [造型与布光](skills/mulight-blender/references/look.md) · [运动](skills/mulight-blender/references/motion.md) · [渲染](skills/mulight-blender/references/render.md) |
+
+> **想先看效果？** 下载并解压整个仓库，双击根目录的 `index.html`。在「镜头放映室」切换 6 部作品、19 张实片截图，点击秒数查看同一部片的不同画面，复制对应的创作指令。页面离线运行，GitHub 文件预览只显示 HTML 源码。
 
 ## 六部作品，六个现场问题
 
@@ -101,7 +123,7 @@ $mulight-film-edit 只把产品亮相多留 6 帧，总时长不变。检查后�
 - 审片工具在 33 秒片段上检查过声音及画面。静止字幕和设计静音也可能触发提示，候选位置需要实际回看。只检查首条音频。抽帧不足以排除短暂错误。
 - 三维工具用 Blender 5.3.1 后台进程验证，生成工程、重新打开并以 Cycles 试渲三帧。其他版本、第三方插件和 GPU 驱动请以本机试渲为准。脚本不安装 Blender，不接管已打开的工程。
 - 只支持聊天、无法运行本地软件的环境可以借用方法和指令，不能直接运行这些工具。两个技能彼此独立，不要求安装沐光其他产品。
-- **故障排查**　找不到技能先检查目录层级与重启。仓库显示 404 时先核对账号和访问权限。找不到程序时告诉 Codex 本机安装位置。输出目录已存在时换新目录。素材缺失、渲错相机或音画不同步，按[剪辑排查表](skills/mulight-film-edit/references/delivery.md)与[三维排查表](skills/mulight-blender/references/render.md)逐项定位。
+- **故障排查**　找不到技能先检查目录层级与重启。下载失败时可按首页的离线步骤安装。找不到程序时告诉 Codex 本机安装位置。输出目录已存在时换新目录。素材缺失、渲错相机或音画不同步，按[剪辑排查表](skills/mulight-film-edit/references/delivery.md)与[三维排查表](skills/mulight-blender/references/render.md)逐项定位。
 
 ---
 

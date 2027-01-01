@@ -28,7 +28,14 @@ dialog{color:inherit;background:#171b21;border:1px solid #505863;max-width:min(9
 <section id="start"><div class="meta"><h2>把它带到下一个项目</h2><small>CODEX　/　SKILLS</small></div><div class="half">
 <article><small>01　/　FILM EDIT</small><h3>影片剪辑</h3><p>交给它一批素材，先确定哪一刀值得留，再做声音、字幕与成片复查。也可以只修一个切点。</p><pre>$mulight-film-edit 把我的素材剪成 30 秒短片。把最有意思的动作放在开头，给最后的结果留出时间。保留可修改的独立音轨。</pre><button class="go">复制剪辑指令</button> <a class="link" href="skills/mulight-film-edit/SKILL.md">说明 ↗</a></article>
 <article><small>02　/　BLENDER</small><h3>三维影像</h3><p>从灰模和机位验证开始，再做几何、材质、灯光与连续运动。先渲染最难的几秒，避免整段返工。</p><pre>$mulight-blender 做一个 8 秒的原创耳机广告。打开盒盖时，让高光扫过金属边缘。先看灰模和三个关键帧，再决定完整渲染。</pre><button class="go">复制三维指令</button> <a class="link" href="skills/mulight-blender/SKILL.md">说明 ↗</a></article></div>
-<details open><summary>安装到 Codex</summary><p>先确认你有仓库访问权限。把下方指令发给 Codex。若已下载压缩包，先解压并在 Codex 里打开该文件夹。</p><pre>请从当前解压目录或 https://github.com/HeyMulight/mulight-cinema-skills 安装 skills/mulight-film-edit 和 skills/mulight-blender 到我的个人 Codex 技能目录。保留同名旧版，不覆盖。验证两套技能是否完整并告诉我如何使用。</pre><button class="go">复制安装指令</button><p>安装后重新启动 Codex，输入 $mulight 查看两个技能。没有出现时检查目录是否多套了一层，确保每个技能目录内直接放着 SKILL.md。只有聊天窗口时可阅读手册，实际制作需要可操作文件和软件的环境。</p></details>
+<details open><summary>安装到 Codex</summary><p>任选一条，复制到 Codex 对话框发送。离线时，请先在 Codex 打开解压后的仓库文件夹。</p><pre>请从当前解压目录把以下完整文件夹安装到我的个人 Codex 技能目录。
+skills/mulight-film-edit
+skills/mulight-blender
+逐个跳过已有的同名目录，不覆盖。核对各技能文件是否齐全，报告安装结果并给我试用指令。不要额外安装软件。</pre><button class="go">复制 · 全部安装 · 剪辑 + Blender 三维</button><pre>请从当前解压目录把以下完整文件夹安装到我的个人 Codex 技能目录。
+skills/mulight-film-edit
+逐个跳过已有的同名目录，不覆盖。核对各技能文件是否齐全，报告安装结果并给我试用指令。不要额外安装软件。</pre><button class="go">复制 · 只装影片剪辑</button><pre>请从当前解压目录把以下完整文件夹安装到我的个人 Codex 技能目录。
+skills/mulight-blender
+逐个跳过已有的同名目录，不覆盖。核对各技能文件是否齐全，报告安装结果并给我试用指令。不要额外安装软件。</pre><button class="go">复制 · 只装 Blender 三维</button><p>安装后在下一轮输入 $mulight 查看已选技能。若没出现，重启 Codex，确认每个技能文件夹内直接放着 SKILL.md。运行三维示例需要 Blender，剪辑脚本需要 Python 和 FFmpeg。</p></details>
 </section></main><footer>沐光影像　·　历史作品截图仅用于技法参考。时间按片头起算。<a href="README.md">项目说明 ↗</a></footer>
 <dialog id="manual"><p>请手动复制以下内容</p><pre id="copytext"></pre><button class="go" onclick="this.parentElement.close()">关闭</button></dialog><div id="note" hidden>已复制</div>
 <script>
